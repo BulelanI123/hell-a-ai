@@ -1,0 +1,15 @@
+{
+    "name": "hell-a-ai",
+    "version": "1.0.0",
+    "description": "hELL-A AI chatbot",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js",
+        "dev": "node --watch server.js"
+    },
+    "dependencies": {
+        "dotenv": "^17.2.3",
+        "express": "^5.1.0",
+        "openai": "^6.0.0"
+    }
+}

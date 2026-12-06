@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="hELL-A AI - Think beyond. Explore what's possible.">
+    <meta name="theme-color" content="#050b18">
+
+    <title>hELL-A AI | Think Beyond</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <canvas id="starfield" aria-hidden="true"></canvas>
+    <div class="space-glow" aria-hidden="true"></div>
+    <div class="space-grid" aria-hidden="true"></div>
+
+    <div class="app-container">
+        <aside class="sidebar">
+
+            <a class="brand" href="#" aria-label="hELL-A AI home">
+                <span class="brand-icon">H</span>
+                <span>hELL-A<span class="brand-light">.ai</span></span>
+            </a>
+
+            <button class="new-chat" id="newChatBtn">
+                <span>＋</span> New conversation
+            </button>
+
+            <div class="sidebar-section">
+                <p class="sidebar-label">WORKSPACE</p>
+                <div class="sidebar-link active"><span>◈</span> Chat</div>
+                <div class="sidebar-link"><span>◷</span> Recent activity</div>
+            </div>
+
+            <div class="sidebar-bottom">
+                <div class="user-profile">
+                    <div class="avatar">B</div>
+                    <div>
+                        <strong>Guest User</strong>
+                        <small>Free workspace</small>
+                    </div>
+                </div>
+            </div>
+
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+                <div class="mobile-brand">
+                    <span class="mobile-logo">H</span> hELL-A AI
+                </div>
+
+                <div class="model-label">
+                    <span class="status-dot"></span> hELL-A Assistant
+                </div>
+
+                <button class="clear-btn" id="clearBtn">Clear chat</button>
+            </header>
+
+            <section class="chat-area" id="chatArea">
+
+                <div class="welcome-screen" id="welcomeScreen">
+
+                    <div class="hero-visual" id="heroVisual">
+                        <div class="orb-shadow"></div>
+                        <div class="orbit orbit-one"></div>
+                        <div class="orbit orbit-two"></div>
+                        <div class="orbit orbit-three"></div>
+
+                        <div class="energy-orb">
+                            <div class="orb-inner">
+                                <div class="orb-core"></div>
+                                <div class="orb-highlight"></div>
+                                <div class="orb-shine"></div>
+                            </div>
+                        </div>
+
+                        <div class="orb-particle particle-one"></div>
+                        <div class="orb-particle particle-two"></div>
+                        <div class="orb-particle particle-three"></div>
+
+                        <div class="visual-label">
+                            <span class="visual-label-dot"></span> INTELLIGENCE IN MOTION
+                        </div>
+                    </div>
+
+                    <div class="hero-copy">
+                        <div class="eyebrow">
+                            <span class="eyebrow-line"></span> YOUR SPACE. YOUR IDEAS. YOUR AI.
+                            <span class="eyebrow-line"></span>
+                        </div>
+
+                        <h1>
+                            Think beyond.<br>
+                            <span class="gradient-text">Think hELL-A.</span>
+                        </h1>
+
+                        <p class="welcome-description">
+                            A new space for ideas, creativity and discovery. Ask questions, explore concepts and turn possibilities into progress.
+                        </p>
+                    </div>
+
+                    <div class="suggestion-heading">
+                        <span>EXPLORE YOUR POSSIBILITIES</span>
+                        <span class="suggestion-heading-line"></span>
+                    </div>
+
+                    <div class="suggestions">
+
+                        <button class="suggestion" data-prompt="Explain artificial intelligence in simple terms">
+                            <span class="suggestion-icon">◈</span>
+                            <strong>Learn something</strong>
+                            <small>Explore new concepts</small>
+                            <span class="card-arrow">↗</span>
+                        </button>
+
+                        <button class="suggestion" data-prompt="Give me five creative software project ideas">
+                            <span class="suggestion-icon">✧</span>
+                            <strong>Generate ideas</strong>
+                            <small>Discover possibilities</small>
+                            <span class="card-arrow">↗</span>
+                        </button>
+
+                        <button class="suggestion" data-prompt="Help me debug a JavaScript application">
+                            <span class="suggestion-icon">⌘</span>
+                            <strong>Write some code</strong>
+                            <small>Build and troubleshoot</small>
+                            <span class="card-arrow">↗</span>
+                        </button>
+
+                        <button class="suggestion" data-prompt="Help me create a personal development plan">
+                            <span class="suggestion-icon">↗</span>
+                            <strong>Plan something</strong>
+                            <small>Organise your next steps</small>
+                            <span class="card-arrow">↗</span>
+                        </button>
+
+                    </div>
+                </div>
+
+                <div class="messages" id="messages"></div>
+
+            </section>
+
+            <footer class="input-area">
+
+                <form class="chat-form" id="chatForm">
+
+                    <textarea id="messageInput" placeholder="Ask hELL-A anything..." rows="1" maxlength="4000" aria-label="Message hELL-A AI">
+                    </textarea>
+
+                    <div class="input-controls">
+
+                        <span class="input-hint">
+                            <span class="input-hint-icon">✦</span> hELL-A AI can make mistakes. Verify important information.
+                        </span>
+
+                        <button type="submit" class="send-btn" id="sendBtn" aria-label="Send message">
+                            ↑
+                        </button>
+
+                    </div>
+
+                </form>
+
+                <p class="footer-note">
+                    POWERED BY <span>hELL-A AI</span>
+                </p>
+
+            </footer>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
